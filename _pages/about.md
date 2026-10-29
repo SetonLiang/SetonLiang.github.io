@@ -103,7 +103,7 @@ You can find my application CV here: [Zhuowen Liang's Curriculum Vitae](../asset
     <a class="publication-image" href='{{ "/images/publications/datamosaic.png" | relative_url }}'>
       <img src='{{ "/images/publications/datamosaic.png" | relative_url }}' alt="DataMosaic framework" loading="lazy">
     </a>
-    <div>
+    <div> 
       <strong>Document-to-Database: Extraction Meets Relational Semantics</strong> <br>
       <span class="pub-authors">Zhengxuan Zhang, <strong><u>Zhuowen Liang</u></strong>, Jiazhuo Chen, Haixun Wang, Nan Tang</span> <br>
       <span class="pub-venue">VLDB 2026 (CCF-A)</span>
@@ -178,6 +178,7 @@ GPA: 3.93/4.0
 
 
 # 🏆 Honors & Awards
+- Best Project Runner-up (DSAA 6000 Course, Table Representation Learning), 2026
 - Chair of the first DSA Table Talks (ICLR 2026 topic), 2026
 - Tencent Enterprise First Price Scholarship, 2023 (5k RMB, Top 2% at SCUT)
 - The First Price Scholarship, 2023
