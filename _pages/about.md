@@ -24,13 +24,14 @@ You can find my application CV here: [Zhuowen Liang's Curriculum Vitae](../asset
 {: .news-title }
 <div class="news-scroll" markdown="1" tabindex="0" role="region" aria-label="News">
 
+- [Dec. 2026] 🎉 Our paper Doc2DB-Bench, Tokenflow were accepted to **ICLR 2027**!
 - [Sep. 2026] 🎉 One paper was accepted to **VLDB 2027**!
 - [Aug. 2026] 🎉 One paper was accepted to **EMNLP 2026**!
 - [Jul. 2026] We launched the [DataSpace Leaderboard](https://dataspace-bench.github.io). Welcome to try it!
 - [May. 2026] 🎉 Two papers were accepted to **Transactions on Visualization and Computer Graphics (TVCG)**!
 - [Apr. 2026] 🎉 Our paper DataMosaic was accepted to **VLDB 2026**!
 - [Mar. 2026] We held the KDD Cup 2026 ([Data Agents for Complex Data Analysis Track](https://dataagent.top)).
-- [Jan. 2026] 🎉 Our paper LiteCost was accepted to **ICLR 2026**!
+- [Jan. 2026] 🎉 Our paper LiteCoST was accepted to **ICLR 2026**!
 - [Jul. 2025] 🎉 One paper about Cybersickness Prediction was accepted to **MM 2025**!
 - [Apr. 2025] We proposed [DataMosaic](https://arxiv.org/abs/2504.10036), a grounded, explainable, and verifiable framework for multi-modal data analytics with LLMs.
 - [Dec. 2024] Received a PhD offer from The Hong Kong University of Science and Technology (Guangzhou).
@@ -57,6 +58,20 @@ You can find my application CV here: [Zhuowen Liang's Curriculum Vitae](../asset
     </div>
   </li>
   <li>
+    <a class="publication-image" href='{{ "/images/publications/doc2db.png" | relative_url }}'>
+      <img src='{{ "/images/publications/doc2db.png" | relative_url }}' alt="Doc2DB-Bench construction framework" loading="lazy">
+    </a>
+    <div>
+      <strong>Beyond Tables: Doc2DB-Bench for Relationally Faithful Document-to-Database Construction</strong> <br>
+      <span class="pub-authors"><strong><u>Zhuowen Liang</u></strong>, Zhengxuan Zhang, Jiayang Wang, Jiazhuo Chen, Nan Tang</span> <br>
+      <span class="pub-venue">ICLR 2027 (CCF-A)</span>
+      <span class="pub-links">
+        <a class="pub-link" href="https://arxiv.org/abs/2608.08459v1"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
+        <a class="pub-link" href="https://github.com/SetonLiang/Doc2DB-Bench"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+      </span>
+    </div>
+  </li>
+  <li>
     <a class="publication-image" href='{{ "/images/publications/docpilot.png" | relative_url }}'>
       <img src='{{ "/images/publications/docpilot.png" | relative_url }}' alt="DocPilot framework" loading="lazy">
     </a>
@@ -67,20 +82,6 @@ You can find my application CV here: [Zhuowen Liang's Curriculum Vitae](../asset
       <span class="pub-links">
         <a class="pub-link" href="https://arxiv.org/abs/2610.21327"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
         <a class="pub-link" href="https://github.com/HKUSTDial/DocPilot"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
-      </span>
-    </div>
-  </li>
-  <li>
-    <a class="publication-image" href='{{ "/images/publications/doc2db.png" | relative_url }}'>
-      <img src='{{ "/images/publications/doc2db.png" | relative_url }}' alt="Doc2DB-Bench construction framework" loading="lazy">
-    </a>
-    <div>
-      <strong>Beyond Tables: Doc2DB-Bench for Relationally Faithful Document-to-Database Construction</strong> <br>
-      <span class="pub-authors"><strong><u>Zhuowen Liang</u></strong>, Zhengxuan Zhang, Jiayang Wang, Jiazhuo Chen, Nan Tang</span> <br>
-      <span class="pub-venue pub-venue--preprint">arXiv 2026</span>
-      <span class="pub-links">
-        <a class="pub-link" href="https://arxiv.org/abs/2608.08459v1"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
-        <a class="pub-link" href="https://github.com/SetonLiang/Doc2DB-Bench"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
       </span>
     </div>
   </li>
