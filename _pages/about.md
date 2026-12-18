@@ -24,7 +24,7 @@ You can find my application CV here: [Zhuowen Liang's Curriculum Vitae](../asset
 {: .news-title }
 <div class="news-scroll" markdown="1" tabindex="0" role="region" aria-label="News">
 
-- [Dec. 2026] 🎉 Our paper Doc2DB-Bench, Tokenflow were accepted to **ICLR 2027**!
+- [Dec. 2026] 🎉 Our paper Doc2DB-Bench, TokenFlow were accepted to **ICLR 2027**!
 - [Sep. 2026] 🎉 One paper was accepted to **VLDB 2027**!
 - [Aug. 2026] 🎉 One paper was accepted to **EMNLP 2026**!
 - [Jul. 2026] We launched the [DataSpace Leaderboard](https://dataspace-bench.github.io). Welcome to try it!
